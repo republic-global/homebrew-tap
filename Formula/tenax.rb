@@ -1,28 +1,28 @@
 class Tenax < Formula
   desc "Command-line for Tenax, Kubernetes database backups and point-in-time restore"
   homepage "https://tenax.run"
-  version "0.22.3"
+  version "0.22.4"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/republic-global/tenax-cli/releases/download/v0.22.3/tenax-darwin-arm64"
-      sha256 "a081562f1bc4f0d09122afb3de5a1614b11aa08dd7c2007409d4bc7719e2312e"
+      url "https://github.com/republic-global/tenax-cli/releases/download/v0.22.4/tenax-darwin-arm64"
+      sha256 "6bb5fae66a31cfd425927adc79a8c1fb1264090231d13fa819e1dbfcabd69cbc"
     end
     on_intel do
-      url "https://github.com/republic-global/tenax-cli/releases/download/v0.22.3/tenax-darwin-amd64"
-      sha256 "10dadf8382e405594b30726de2429a3d5098ae121a097779525a48723a044e3e"
+      url "https://github.com/republic-global/tenax-cli/releases/download/v0.22.4/tenax-darwin-amd64"
+      sha256 "351223edbe77ac7d6aa6d3178b55aa164234fa094707c48c1d8e3a341baf776f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/republic-global/tenax-cli/releases/download/v0.22.3/tenax-linux-arm64"
-      sha256 "ed8e9cb09fc629660fbd71d9d2de489330991b3f4307b4ee7e417c696551df6a"
+      url "https://github.com/republic-global/tenax-cli/releases/download/v0.22.4/tenax-linux-arm64"
+      sha256 "b51899f930c8e11a61c4416b59b855b05899027bcc37bb6f59cf98a35e598002"
     end
     on_intel do
-      url "https://github.com/republic-global/tenax-cli/releases/download/v0.22.3/tenax-linux-amd64"
-      sha256 "b68f5d3e5a485a561aaf1e2a1911058c731281308762beb657ff8d74c9789c4a"
+      url "https://github.com/republic-global/tenax-cli/releases/download/v0.22.4/tenax-linux-amd64"
+      sha256 "ef45c516ed701ef2b46cdfb4a6f8fbe80b39c25b8657399b694f9bd0abc6cc2f"
     end
   end
 
